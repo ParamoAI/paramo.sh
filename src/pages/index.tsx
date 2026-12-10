@@ -11,6 +11,9 @@ export default function HomePage() {
   return (
     <>
       <SeoHead title={pageTitle} description={SITE_DESCRIPTION} path="/">
+        {/* Proves to OpenAI that Páramo controls this site (business profile
+            verification, 2026-12-10). Keep it, or the verification can lapse. */}
+        <meta name="business-profile-verification" content="JmKgsbvOc2906SIj6Vy8eRdN5fSuey9r5WAlXtqjM_k" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       </SeoHead>
       <Home />
